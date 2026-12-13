@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox Axes</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+
+        .container {
+            /* Common Flexbox CSS */
+            display: flex;
+
+            width: 500px;
+            height: 250px;
+            background-color: #e5e7eb;
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+
+        .row-container {
+            flex-direction: row;
+        }
+
+        .column-container {
+            flex-direction: column;
+        }
+
+        .item {
+            background-color: #2563eb;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Row Direction</h2>
+    <p>Main Axis: Horizontal | Cross Axis: Vertical</p>
+
+    <div class="container row-container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+
+    <h2>Column Direction</h2>
+    <p>Main Axis: Vertical | Cross Axis: Horizontal</p>
+
+    <div class="container column-container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+
+</body>
+</html>
