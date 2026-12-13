@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sneaker Landing Page</title>
+
+    <style>
+
+        /* 1. CSS Variables */
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #fbbf24;
+            --background-color: #f1f5f9;
+        }
+
+        /* 2. Apply box-sizing to all elements */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* 3. Element selector */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: var(--background-color);
+        }
+
+        /* Navigation */
+        .navbar {
+            background-color: var(--primary-color);
+            padding: 15px;
+        }
+
+        .navbar a {
+            display: inline-block;
+            padding: 12px 20px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .navbar a:hover {
+            background-color: var(--secondary-color);
+            color: black;
+        }
+
+        /* Main content */
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        /* Hero section */
+        #hero {
+            background-color: white;
+            min-height: 60vh;
+            padding: 40px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        #hero h1 {
+            font-size: 3rem;
+            color: var(--primary-color);
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-color);
+            color: black;
+        }
+
+        /* Products section */
+        .products {
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        /* Product cards */
+        .product-card {
+            display: inline-block;
+            width: 280px;
+            padding: 20px;
+            margin: 15px;
+            border: 2px solid var(--primary-color);
+            background-color: white;
+            vertical-align: top;
+        }
+
+        .product-card h3 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .product-card p {
+            color: #555;
+            padding: 10px;
+        }
+
+        /* Featured product using ID */
+        #featured {
+            border: 3px solid var(--secondary-color);
+        }
+
+        /* Full-width footer */
+        footer {
+            display: block;
+            width: 100%;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Main container -->
+    <div class="container">
+
+        <!-- Hero section -->
+        <section id="hero">
+
+            <h1>Step Into Style</h1>
+
+            <p>
+                Discover the latest collection of stylish
+                and comfortable sneakers.
+            </p>
+
+            <button class="btn">Shop Now</button>
+
+        </section>
+
+        <!-- Products section -->
+        <section class="products">
+
+            <h2>Our Latest Sneakers</h2>
+
+            <div class="product-card" id="featured">
+
+                <h3>Air Max Sneakers</h3>
+
+                <p>
+                    Stylish sneakers with maximum comfort.
+                </p>
+
+                <h3>₹3,499</h3>
+
+                <button class="btn">Buy Now</button>
+
+            </div>
+
+            <div class="product-card">
+
+                <h3>Classic Sneakers</h3>
+
+                <p>
+                    Perfect sneakers for everyday use.
+                </p>
+
+                <h3>₹2,499</h3>
+
+                <button class="btn">Buy Now</button>
+
+            </div>
+
+            <div class="product-card">
+
+                <h3>Sport Sneakers</h3>
+
+                <p>
+                    Lightweight sneakers for sports activities.
+                </p>
+
+                <h3>₹2,999</h3>
+
+                <button class="btn">Buy Now</button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sneaker Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
