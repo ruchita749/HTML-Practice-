@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Compare Box Sizing</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        /* First box */
+        .content-box {
+            width: 300px;
+            padding: 20px;
+            border: 5px solid black;
+            box-sizing: content-box;
+            background-color: lightblue;
+            margin-bottom: 30px;
+        }
+
+        /* Second box */
+        .border-box {
+            width: 300px;
+            padding: 20px;
+            border: 5px solid black;
+            box-sizing: border-box;
+            background-color: lightgreen;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Box 1 - Content Box</h2>
+
+    <div class="content-box">
+        This is content-box.
+        The total width is 350px.
+    </div>
+
+    <h2>Box 2 - Border Box</h2>
+
+    <div class="border-box">
+        This is border-box.
+        The total width is 300px.
+    </div>
+
+</body>
+</html>
