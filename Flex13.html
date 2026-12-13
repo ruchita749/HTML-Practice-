@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Hero Section</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            min-height: 500px;
+            background-color: #e0f2fe;
+            padding: 40px;
+            gap: 30px;
+        }
+
+        .hero-content {
+            background-color: #2563eb;
+            color: white;
+            padding: 30px;
+
+            flex-grow: 1;
+            flex-basis: 400px;
+        }
+
+        .hero-image {
+            background-color: #94a3b8;
+            color: white;
+            padding: 30px;
+            min-height: 300px;
+
+            flex-grow: 0;
+            flex-basis: 300px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: white;
+            color: #2563eb;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Change layout to column on smaller screens */
+        @media (max-width: 600px) {
+            .hero {
+                flex-direction: column;
+            }
+
+            .hero-content,
+            .hero-image {
+                width: 100%;
+                flex-basis: auto;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <div class="hero-content">
+            <h1>Discover Something New</h1>
+
+            <p>
+                Explore our latest collection and find products
+                that match your style.
+            </p>
+
+            <button>Explore Now</button>
+        </div>
+
+        <div class="hero-image">
+            <h2>Image Placeholder</h2>
+        </div>
+
+    </div>
+
+</body>
+</html>
