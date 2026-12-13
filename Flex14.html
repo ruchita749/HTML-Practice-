@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Store</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f5f9;
+        }
+
+        /* Navigation */
+
+        .navbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            background-color: #1e293b;
+            padding: 20px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-item {
+            color: white;
+            padding: 10px 20px;
+            background-color: #334155;
+        }
+
+        /* Categories */
+
+        .categories {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;
+
+            padding: 25px;
+            background-color: white;
+        }
+
+        .category {
+            background-color: #dbeafe;
+            padding: 20px;
+            text-align: center;
+
+            flex-grow: 1;
+            flex-basis: 150px;
+        }
+
+        /* Products */
+
+        .products {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: stretch;
+            gap: 20px;
+
+            padding: 25px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            min-height: 250px;
+
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 220px;
+        }
+
+        /* Second product */
+
+        .product-two {
+            flex: 1 1 220px;
+        }
+
+        /* Third product */
+
+        .product-three {
+            flex-grow: 2;
+        }
+
+        /* Fourth product */
+
+        .product-four {
+            align-self: flex-start;
+        }
+
+        .product button {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Responsive layout */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+            }
+
+            .products {
+                flex-direction: column;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <div class="navbar">
+
+        <div class="logo">ShopZone</div>
+
+        <div class="nav-links">
+            <div class="nav-item">Home</div>
+            <div class="nav-item">Products</div>
+            <div class="nav-item">Offers</div>
+            <div class="nav-item">Contact</div>
+        </div>
+
+    </div>
+
+    <!-- Categories -->
+
+    <h2>Shop by Category</h2>
+
+    <div class="categories">
+
+        <div class="category">Shoes</div>
+        <div class="category">Clothing</div>
+        <div class="category">Watches</div>
+        <div class="category">Accessories</div>
+        <div class="category">Electronics</div>
+
+    </div>
+
+    <!-- Products -->
+
+    <h2>Featured Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <h3>Running Shoes</h3>
+            <p>₹2,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product product-two">
+            <h3>Smart Watch</h3>
+            <p>₹4,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product product-three">
+            <h3>Headphones</h3>
+            <p>₹1,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product product-four">
+            <h3>Backpack</h3>
+            <p>₹1,499</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
